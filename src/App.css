@@ -1,0 +1,40 @@
+body{
+    background-image: url("/img copy.PNG");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 200px;
+    font-family: "Open Sans", sans-serif;
+}
+  h2{
+    font-size: 28px;
+    font-weight: 400;
+    color:#353535e9;
+  }
+  p{
+   font-size: 18px;
+   color:#353535ee;
+   
+}
+.btn{
+    background-color: transparent;
+    margin-top: 28px;
+    border-radius: 50px;
+    width: 150px;
+    padding: 10px;
+    font-size: 14px;
+    font-family: "Open Sans", sans-serif;
+    color:#353535ee;
+    border:0.5px solid #808082a1;
+    transition: 0.3s;
+}
+.btn:hover{
+    box-shadow: 0 0 8px rgba(0,0,0,0.15);
+    
+}
